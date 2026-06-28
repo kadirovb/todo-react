@@ -1,0 +1,68 @@
+
+
+.completed {
+  text-decoration: line-through;
+  color: #808080;
+}
+
+.task {
+  background: #262626;
+  border: 1px solid #333333;
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 12px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.task p {
+  flex: 1;
+  color: white;
+}
+
+.check,
+.delete {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.check {
+  color: #4ea8de;
+}
+
+.delete {
+  color: #808080;
+}
+
+.delete:hover {
+  color: #e25858;
+}
+
+
+.task {
+  transition: .3s;
+}
+
+.task:hover {
+  border-color: #4ea8de;
+}
+
+.delete {
+  transition: .3s;
+}
+
+.delete:hover {
+  color: #e25858;
+}
+
+.check {
+  transition: .3s;
+}
+
+.check:hover {
+  transform: scale(1.1);
+}

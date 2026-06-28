@@ -1,0 +1,21 @@
+.header {
+  background: #0d0d0d;
+  height: 200px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.header h1 {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.blue {
+  color: #4ea8de;
+}
+
+.purple {
+  color: #8284fa;
+}
